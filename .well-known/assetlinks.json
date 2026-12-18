@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.liaange67_lang.twa",
+      "sha256_cert_fingerprints": [
+        "82:9E:D0:D5:C3:9B:3A:87:64:38:2A:31:78:C2:FC:BC:0C:5A:27:2F:F1:9C:24:52:11:01:FE:C8:29:32:F0:16"
+      ]
+    }
+  }
+]
